@@ -1,35 +1,45 @@
 # Hi there, I'm Melody 👋
 
-## 🤖 Aspiring AI Engineer
+## 🤖 AI Engineer | 🐹 Go Developer
 
-I am passionate about building intelligent solutions using **Artificial Intelligence, Machine Learning, and Data Science**. I enjoy transforming data into meaningful insights and developing AI-powered applications that solve real-world problems.
+I am passionate about building intelligent and scalable software solutions using **Artificial Intelligence, Machine Learning, Python, and Go**. I enjoy solving real-world problems through data-driven applications, backend systems, and modern software engineering practices.
 
 ### 🚀 What I'm Working On
-- Building machine learning projects
-- Developing predictive analytics solutions
-- Exploring artificial intelligence and data science
-- Creating educational technology solutions like **EduPredict AI**
+- Machine Learning and AI projects
+- Backend development with Go
+- Data analysis and predictive modeling
+- Building scalable applications and APIs
+- Developing EduPredict AI
 
-### 🛠️ Tech Stack
+### 🛠️ Technologies & Tools
+
+#### AI & Data Science
 - Python
 - Pandas
 - NumPy
 - Scikit-Learn
 - Machine Learning
 - Data Analysis
+
+#### Backend Development
+- Go (Golang)
+- REST APIs
 - Git & GitHub
+- Docker
+- Linux
 
 ### 🌱 Currently Learning
 - Advanced Machine Learning
 - Deep Learning
-- AI Model Deployment
 - MLOps
+- Microservices with Go
+- Cloud Computing
 
 ### 🎯 Career Goal
-To become a world-class AI Engineer who creates innovative solutions that improve lives through technology and intelligent systems.
+To become a world-class AI Engineer and Software Engineer, building intelligent systems and high-performance applications that create real impact.
 
-### 📫 Connect With Me
-Feel free to explore my repositories and follow my journey as I learn, build, and grow in the field of Artificial Intelligence.
+### 📫 Let's Connect
+Feel free to explore my repositories and follow my journey as I learn, build, and contribute to the tech community.
 
 ---
-⭐ "Turning data into intelligence and ideas into solutions."
+⭐ Building AI solutions with Python and scalable systems with Go.
